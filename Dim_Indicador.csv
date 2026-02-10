@@ -1,0 +1,13 @@
+ID_Indicador;Indicador;Categoria
+1;Receita;Financeiro
+2;Margem Operacional;Financeiro
+3;EBITDA;Financeiro
+4;Custo Operacional;Financeiro
+5;ROI;Financeiro
+6;Produtividade;Operacional
+7;Eficiência Logística;Operacional
+8;Tempo de Ciclo;Operacional
+9;Capacidade Utilizada;Operacional
+10;Satisfação do Cliente;Qualidade
+11;Índice de Qualidade;Qualidade
+12;Retrabalho;Qualidade
